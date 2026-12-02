@@ -56,6 +56,13 @@ opkg install torrserver-upx_145.2-r1_aarch64_cortex-a53.ipk
 opkg install luci-app-torrserver_1.0-r1_all.ipk
 opkg install luci-i18n-torrserver-ru_0_all.ipk
 ```
+или так
+```bash
+opkg update
+opkg install https://github.com/Denis11212/TorrServer-OpenWrt/releases/download/MatriX.152/torrserver_152-r1_aarch64_cortex-a53.ipk
+opkg install https://github.com/Denis11212/TorrServer-OpenWrt/releases/download/MatriX.152/luci-app-torrserver_1.0-r1_all-owrt24.10.8-all.ipk
+opkg install https://github.com/Denis11212/TorrServer-OpenWrt/releases/download/MatriX.152/luci-i18n-torrserver-ru_0_all-owrt24.10.8-all.ipk
+```
 
 # Работа с Actions
   
